@@ -69,11 +69,11 @@ export const ROUTE_SEO: Record<ActiveRoute, RouteSeoConfig> = {
   about: {
     path: '/about',
     breadcrumbLabel: 'About Us',
-    title: 'About Winwrite – Student-Powered Startup Copywriting & Mentorship',
+    title: 'About Winwrite – Saad Hafeez, Hafizullah Khan & Salman Khan',
     description:
-      'Discover Winwrite’s purpose-driven, student-powered copywriting mission led by Saad Hafeez under MBA mentor Hafizullah Khan—delivering startup copywriting, IP support, and best ebooks for new entrepreneurs.',
+      'Let’s grow your business with Saad Hafeez (copywriter mentored by Hafizullah Khan) and Salman Khan (advocate offering copyrights & trademarks registry services).',
     keywords:
-      'Saad Hafeez copywriter, Hafizullah Khan author, Winwrite Peshawar Cantt, student-powered copywriting Pakistan, copywriter for startups, small business copyright protection, startup growth playbook',
+      'Saad Hafeez copywriter, Hafizullah Khan enterprise development specialist, Salman Khan advocate, copyrights and trademarks registry services, Winwrite Peshawar Cantt, copywriter for startups, small business copyright protection',
     schemaType: 'AboutPage',
   },
   contact: {

@@ -1,7 +1,8 @@
 export const WINWRITE_BRAND = {
   name: 'Winwrite',
   logoUrl: 'https://i.postimg.cc/d3dRRCYG/Whats-App-Image-2026-11-22-at-7-40-42-PM.jpg',
-  aboutPortraitUrl: 'https://i.postimg.cc/g2VD05Tv/Picture1.jpg',
+  aboutPortraitUrl: 'https://i.postimg.cc/j27Y3Ldr/Whats-App-Image-2026-12-04-at-8-56-37-PM.jpg',
+  salmanPortraitUrl: 'https://i.postimg.cc/D0X3p8yT/Whats-App-Image-2026-12-04-at-8-56-48-PM.jpg',
   phoneDisplay: '03700800052',
   phoneFormatted: '+92 370 0800052',
   phoneHref: 'tel:+923700800052',

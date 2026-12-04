@@ -186,9 +186,9 @@ export default function App() {
               transition={{ duration: 0.25 }}
             >
               <PageBanner
-                kicker="About Winwrite · Saad Hafeez & Hafizullah Khan"
-                title="Great Small Businesses Deserve to Be Heard."
-                subtitle="Copywriting with a purpose—grounded in real-world business and accessible student-powered support."
+                kicker="About Winwrite · Saad Hafeez, Hafizullah Khan & Salman Khan"
+                title="Let’s Grow Your Business."
+                subtitle="Copywriting with a purpose & specialized copyrights and trademarks registry services—built for small businesses."
                 image="/src/assets/images/service_business_plan_1795373937380.jpg"
                 accentBar="bg-orange-500"
                 breadcrumbLabel="About Us"
