@@ -139,7 +139,7 @@ export default function App() {
               transition={{ duration: 0.25 }}
             >
               <PageBanner
-                kicker="Winwrite Bookstore · PKR 1,200 Each"
+                kicker="Winwrite Bookstore · PKR 300 – PKR 1,500"
                 title="4 Startup Books. Free 2–3 Page Demo PDFs."
                 subtitle="Open any 2–3 page demo PDF in a new tab, and order complete books via WhatsApp (03700800052)."
                 image="/src/assets/images/hero_winwrite_studio_1795373936173.jpg"
@@ -149,7 +149,7 @@ export default function App() {
               />
               <BooksStoreSection />
               <PricingSection onInquireService={handleSelectServiceForBrief} />
-              <ProjectBriefSection preselectedService="Book Purchase (PKR 1,200)" />
+              <ProjectBriefSection preselectedService="Book Purchase (PKR 300 – PKR 1,500)" />
             </motion.div>
           )}
 
@@ -188,7 +188,7 @@ export default function App() {
               <PageBanner
                 kicker="About Winwrite · Saad Hafeez & Hafizullah Khan"
                 title="Great Small Businesses Deserve to Be Heard."
-                subtitle="Copywriting with a purpose—grounded in real-world business and accessible youth-powered support."
+                subtitle="Copywriting with a purpose—grounded in real-world business and accessible student-powered support."
                 image="/src/assets/images/service_business_plan_1795373937380.jpg"
                 accentBar="bg-orange-500"
                 breadcrumbLabel="About Us"

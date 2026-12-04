@@ -43,7 +43,7 @@ export function BooksStoreSection() {
         >
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-orange-600 mb-1">
-              4 Business Books · Free 2–3 Page Demo Previews
+              Startup Growth Playbooks · Best Ebooks for New Entrepreneurs
             </p>
             <h2
               className="font-display font-extrabold text-3xl sm:text-5xl text-slate-950 tracking-tight"
@@ -96,8 +96,8 @@ export function BooksStoreSection() {
               <div className="lg:col-span-7 p-5 sm:p-8 lg:p-10 flex flex-col justify-between space-y-5">
                 <div className="space-y-3.5">
                   <div className="text-xs font-semibold text-slate-500">
-                    <span className="text-orange-600">{book.category}</span> &middot; Complete Book:{' '}
-                    {book.pages} Pages
+                    <span className="text-orange-600">{book.category}</span> &middot;{' '}
+                    {book.pages ? `Complete Book: ${book.pages} Pages` : 'Complete Digital Edition'}
                   </div>
 
                   <h3 className="font-display font-extrabold text-2xl sm:text-4xl text-slate-950 leading-tight">
@@ -116,8 +116,9 @@ export function BooksStoreSection() {
                     </div>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                       The PDF link below opens a <strong className="font-semibold">2–3 page demo preview</strong>{' '}
-                      in a new browser tab—not the complete book. To order the full {book.pages}-page
-                      edition, message us on WhatsApp ({WINWRITE_BRAND.phoneDisplay}).
+                      in a new browser tab—not the complete book. To order{' '}
+                      {book.pages ? `the full ${book.pages}-page edition` : 'the complete edition'}, message
+                      us on WhatsApp ({WINWRITE_BRAND.phoneDisplay}).
                     </p>
                   </div>
 

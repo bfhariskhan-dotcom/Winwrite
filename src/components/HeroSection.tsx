@@ -43,8 +43,8 @@ const BOOK_SPINES: BookSpineTopic[] = [
     accentHex: '#059669',
     bookIndex: 1, // From Waste to Gems
     headline: 'Turning Overlooked Value Into Profitable Ventures',
-    summary: 'Capital-light venture models and real-world entrepreneurship playbooks.',
-    rateLabel: '4 Startup Books · PKR 1,200 Each',
+    summary: 'An unforgettable journey of resilience, trust, and entrepreneurship from waste to gems.',
+    rateLabel: '4 Startup Ebooks · PKR 300 – 1,500',
   },
   {
     id: 'sme',
@@ -255,13 +255,13 @@ export function HeroSection() {
               Copy that hooks
               <br />
               <span className="font-serif italic font-semibold text-[#132B45] mr-2">and</span>
-              <span className="text-[#D49724]">Ads that converts</span>
+              <span className="text-[#D49724]">Ads that convert</span>
             </h1>
 
             <p className="mt-3 text-sm sm:text-lg text-slate-800 max-w-xl mx-auto leading-snug">
-              <strong className="font-bold">High impact scripts,</strong> persuasive product
-              description, and <strong className="font-bold">full copyright</strong> licensing built
-              to grow your brand
+              <strong className="font-bold">High-impact scripts,</strong> persuasive product
+              descriptions, and <strong className="font-bold">full commercial rights</strong> built
+              to scale your brand.
             </p>
           </motion.div>
 

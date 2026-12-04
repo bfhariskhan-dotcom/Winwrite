@@ -8,23 +8,23 @@ interface AboutSectionProps {
 
 const GROWTH_PILLARS = [
   {
-    title: 'Emails, Website & Landing Page Copy',
-    text: 'Clear, customer-focused messaging that explains what you do in seconds and turns casual visitors into paying clients.',
+    title: 'Startup Website & Landing Page Copy',
+    text: 'Affordable website copywriter and startup landing page copywriter crafting small business copywriting services that turn visitors into paying clients.',
     accent: 'bg-orange-500',
   },
   {
-    title: 'Funding & Grant Proposals',
-    text: 'Persuasive, structured proposals that help startups and community enterprises secure the capital they need to launch or expand.',
+    title: 'Pitch Decks, Funding & Copyright Protection',
+    text: 'Pitch deck copywriter and grant proposals alongside small business copyright protection, startup intellectual property services, and affordable copyright registration guidance.',
     accent: 'bg-emerald-500',
   },
   {
-    title: 'Brand Storytelling & Sales Collateral',
-    text: 'Authentic brochures, product descriptions, and pitch decks that build trust—especially for new founders competing against established brands.',
+    title: 'Brand Storytelling & Digital Product IP',
+    text: 'Authentic product descriptions, full commercial rights, copyright filing for digital products, and startup trademark and copyright help for growing founders.',
     accent: 'bg-rose-500',
   },
   {
-    title: 'Practical Guides & Educational Content',
-    text: 'Actionable e-books and resources designed to demystify entrepreneurship, from validating your first idea to launching online.',
+    title: 'Lead Magnet & Startup Ebooks',
+    text: 'Best ebooks for new entrepreneurs, startup growth playbook guides, bootstrapping a business PDF editions, and lead magnet ebook writer for startups.',
     accent: 'bg-indigo-600',
   },
 ];
@@ -41,8 +41,8 @@ const TRUST_REASONS = [
 ];
 
 const SOCIAL_MISSION_POINTS = [
-  'Pay at least 3 times less than the market rate while getting the surety of superior copy.',
-  'Your project helps youth meet their educational expenses while working and growing with us.',
+  'Pay at least 3 times less than the market rate while getting a dedicated copywriter for startups.',
+  'Your project helps students meet their educational expenses while working and growing with us.',
   'Before starting any task, we ask about your business scale—because we care about the sustainability of micro and small enterprises rather than getting handsome amounts.',
 ];
 

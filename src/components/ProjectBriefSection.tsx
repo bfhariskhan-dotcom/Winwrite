@@ -22,7 +22,7 @@ const INQUIRY_TOPICS = [
   'Ad Creation & Scripts',
   'Business Plan Development',
   'Business Proposals',
-  'Book Purchase (PKR 1,200)',
+  'Book Purchase (PKR 300 – PKR 1,500)',
 ];
 
 export function ProjectBriefSection({ preselectedService }: ProjectBriefSectionProps) {

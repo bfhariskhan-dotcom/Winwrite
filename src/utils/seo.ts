@@ -39,41 +39,41 @@ export const ROUTE_SEO: Record<ActiveRoute, RouteSeoConfig> = {
   home: {
     path: '/',
     breadcrumbLabel: 'Home',
-    title: 'Winwrite – Business Books, Copywriting & Proposals Studio',
+    title: 'Winwrite – Copywriter for Startups, Commercial Rights & Business Ebooks',
     description:
-      'Open free 2-3 page startup book PDF demos (PKR 1,200 full edition) and hire Winwrite in Peshawar Cantt for copywriting, ad scripts, business plans, and proposals.',
+      'Copy that hooks and Ads that convert. Hire an affordable website copywriter, startup landing page copywriter & pitch deck copywriter with full commercial rights, plus startup ebooks from PKR 300.',
     keywords:
-      'Winwrite, business books Pakistan, copywriting services Peshawar Cantt, ad scripts Pakistan, business plan development PKR, grant proposals, Saad Hafeez, Hafizullah Khan',
+      'Winwrite, copywriter for startups, small business copywriting services, affordable website copywriter, startup landing page copywriter, pitch deck copywriter, small business copyright protection, startup intellectual property services, affordable copyright registration, copyright filing for digital products, startup trademark and copyright help, startup growth playbook, small business marketing guide ebook, bootstrapping a business PDF, best ebooks for new entrepreneurs, lead magnet ebook writer for startups, From Waste to Gems, waste, gems, Saad Hafeez, Hafizullah Khan',
     schemaType: 'WebPage',
   },
   books: {
     path: '/books',
     breadcrumbLabel: 'Books & PDFs',
-    title: '4 Startup Business Books (PKR 1,200) & Demo PDFs – Winwrite',
+    title: '4 Startup Growth Ebooks (PKR 300–1,500) & Demo PDFs – Winwrite',
     description:
-      'Preview 2-3 page demo PDFs of From Business Idea to Winning Proposal, From Waste to Gems, The Right Business Idea, and Your Ecommerce Journey.',
+      'Preview 2-3 page demo PDFs of From Business Idea to Winning Proposal (18 pages, PKR 800), From Waste to Gems (233 pages, PKR 1,500), The Right Business Idea (26 pages, PKR 300), and Your Ecommerce Journey (PKR 500).',
     keywords:
-      'From Business Idea to Winning Proposal PDF, From Waste to Gems PDF, The Right Business Idea PDF, Your Ecommerce Journey PDF, entrepreneurship books Pakistan',
+      'startup growth playbook, small business marketing guide ebook, bootstrapping a business PDF, best ebooks for new entrepreneurs, lead magnet ebook writer for startups, From Business Idea to Winning Proposal PDF, From Waste to Gems PDF, waste, gems, The Right Business Idea PDF, Your Ecommerce Journey PDF',
     schemaType: 'CollectionPage',
   },
   services: {
     path: '/services',
     breadcrumbLabel: 'Writing Services',
-    title: 'Copywriting, Ads, Business Plans & Proposals (PKR) – Winwrite',
+    title: 'Small Business Copywriting, Pitch Decks & Copyright Services – Winwrite',
     description:
-      'Small-business copywriting from PKR 2,000, ad creation scripts PKR 3,000, funding proposals PKR 5,000, and business plans PKR 8,000 by Winwrite.',
+      'Hire a copywriter for startups, affordable website copywriter, startup landing page copywriter, and pitch deck copywriter from PKR 2,000, with full commercial rights and copyright protection guidance.',
     keywords:
-      'copywriting Pakistan PKR 2000, ad scripts writer, small business plan Pakistan, funding and grant proposal writing, Deans Trade Center Peshawar',
+      'copywriter for startups, small business copywriting services, affordable website copywriter, startup landing page copywriter, pitch deck copywriter, small business copyright protection, startup intellectual property services, affordable copyright registration, copyright filing for digital products, startup trademark and copyright help, PKR 2000 copywriting',
     schemaType: 'CollectionPage',
   },
   about: {
     path: '/about',
     breadcrumbLabel: 'About Us',
-    title: 'About Winwrite – Saad Hafeez & Hafizullah Khan Mentorship',
+    title: 'About Winwrite – Student-Powered Startup Copywriting & Mentorship',
     description:
-      'Discover Winwrite’s purpose-driven copywriting mission led by Saad Hafeez under MBA mentor and author Hafizullah Khan at 3x lower small-business rates.',
+      'Discover Winwrite’s purpose-driven, student-powered copywriting mission led by Saad Hafeez under MBA mentor Hafizullah Khan—delivering startup copywriting, IP support, and best ebooks for new entrepreneurs.',
     keywords:
-      'Saad Hafeez copywriter, Hafizullah Khan author, Winwrite Peshawar Cantt, social impact copywriting Pakistan, startup storytelling',
+      'Saad Hafeez copywriter, Hafizullah Khan author, Winwrite Peshawar Cantt, student-powered copywriting Pakistan, copywriter for startups, small business copyright protection, startup growth playbook',
     schemaType: 'AboutPage',
   },
   contact: {
@@ -81,9 +81,9 @@ export const ROUTE_SEO: Record<ActiveRoute, RouteSeoConfig> = {
     breadcrumbLabel: 'Contact & Inquiry',
     title: 'Contact Winwrite – WhatsApp 03700800052 | Peshawar Cantt',
     description:
-      'Book copywriting, ad scripts, business plans, or order startup PDF books directly via WhatsApp 03700800052 or paksaadhafiz@gmail.com.',
+      'Book small business copywriting services, pitch deck copy, startup intellectual property help, or order startup ebooks directly via WhatsApp 03700800052.',
     keywords:
-      'contact Winwrite, Deans Trade Center Peshawar Cantt, 03700800052, paksaadhafiz@gmail.com, hire copywriter Pakistan',
+      'contact Winwrite, Deans Trade Center Peshawar Cantt, 03700800052, paksaadhafiz@gmail.com, affordable website copywriter, startup landing page copywriter, startup trademark and copyright help',
     schemaType: 'ContactPage',
   },
   privacy: {
@@ -91,8 +91,8 @@ export const ROUTE_SEO: Record<ActiveRoute, RouteSeoConfig> = {
     breadcrumbLabel: 'Privacy Policy',
     title: 'Privacy Policy & Client Confidentiality – Winwrite',
     description:
-      'Learn how Winwrite protects client inquiries, startup concepts, and confidential business documents under strict non-disclosure standards.',
-    keywords: 'Winwrite privacy policy, NDA business plan confidentiality Pakistan',
+      'Learn how Winwrite protects client inquiries, startup concepts, and intellectual property under strict non-disclosure standards.',
+    keywords: 'Winwrite privacy policy, NDA business plan confidentiality, small business copyright protection',
     schemaType: 'WebPage',
   },
   terms: {
@@ -100,8 +100,8 @@ export const ROUTE_SEO: Record<ActiveRoute, RouteSeoConfig> = {
     breadcrumbLabel: 'Terms & Conditions',
     title: 'Terms & Conditions for Books & Writing Services – Winwrite',
     description:
-      'Review Winwrite terms covering 2-3 page demo PDFs, PKR 1,200 complete book editions, revision rounds, and micro-enterprise service scope.',
-    keywords: 'Winwrite terms and conditions, book demo terms, copywriting revisions',
+      'Review Winwrite terms covering 2-3 page demo PDFs, PKR 300–1,500 complete ebook editions, full commercial rights, and revision rounds.',
+    keywords: 'Winwrite terms and conditions, full commercial rights copywriting, bootstrapping a business PDF',
     schemaType: 'WebPage',
   },
   'not-found': {
@@ -227,7 +227,7 @@ function upsertRouteStructuredData(route: ActiveRoute, canonicalUrl: string, con
           brand: { '@type': 'Brand', name: WINWRITE_BRAND.name },
           author: { '@type': 'Person', name: 'Hafizullah Khan' },
           bookFormat: 'https://schema.org/EBook',
-          numberOfPages: book.pages,
+          ...(book.pages ? { numberOfPages: book.pages } : {}),
           offers: {
             '@type': 'Offer',
             price: String(book.priceDigitalPkr),

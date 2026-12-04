@@ -29,7 +29,7 @@ const PRIVACY_SECTIONS = [
 const TERMS_SECTIONS = [
   {
     title: '01. Books, 2–3 Page Demo PDFs & Complete Editions',
-    body: 'PDF preview links open a free 2–3 page sample demo in a new browser tab for personal preview. Complete full-book PDF editions (PKR 1,200 each) are delivered directly upon order confirmation via WhatsApp.',
+    body: 'PDF preview links open a free 2–3 page sample demo in a new browser tab for personal preview. Complete full-book PDF editions (PKR 300 – PKR 1,500) are delivered directly upon order confirmation via WhatsApp.',
   },
   {
     title: '02. Ordering & Delivery',

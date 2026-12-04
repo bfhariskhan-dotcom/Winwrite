@@ -33,8 +33,9 @@ export function ServicesSection({ onSelectService }: ServicesSectionProps) {
             </h2>
           </div>
 
-          <p className="text-xs sm:text-sm text-slate-600 max-w-sm">
-            Social-mission pricing built for small businesses—pick a service to view deliverables.
+          <p className="text-xs sm:text-sm text-slate-600 max-w-md">
+            Your copywriter for startups, affordable website copywriter, pitch deck copywriter,
+            and startup intellectual property &amp; copyright support—built for small businesses.
           </p>
         </motion.div>
 
