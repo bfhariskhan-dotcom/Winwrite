@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    scrollbar-width: thin;
+    scrollbar-color: #f97316 #f8fafc;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-display);
+    font-variant-numeric: tabular-nums lining-nums;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom Brand Orange & Spectrum Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #f97316 0%,
+    #f43f5e 35%,
+    #10b981 70%,
+    #6366f1 100%
+  );
+  border-radius: 9999px;
+  border: 2px solid #f8fafc;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #ea580c 0%,
+    #e11d48 35%,
+    #059669 70%,
+    #4f46e5 100%
+  );
+}
+
+/* Soft Warm Orange + Multi-Hue Page Canvas Gradients */
+.bg-soft-prism {
+  background:
+    radial-gradient(circle at 8% 12%, rgba(249, 115, 22, 0.08), transparent 44%),
+    radial-gradient(circle at 92% 18%, rgba(245, 158, 11, 0.06), transparent 45%),
+    radial-gradient(circle at 50% 85%, rgba(99, 102, 241, 0.045), transparent 50%),
+    #ffffff;
+}
+
+.bg-soft-warm {
+  background:
+    radial-gradient(circle at 12% 20%, rgba(249, 115, 22, 0.075), transparent 45%),
+    radial-gradient(circle at 88% 80%, rgba(16, 185, 129, 0.055), transparent 45%),
+    #fffcfa;
+}
+
+/* Spectrum Bar & Warm Orange Highlight Text */
+.spectrum-gradient {
+  background: linear-gradient(
+    90deg,
+    #f97316 0%,
+    #f43f5e 28%,
+    #f59e0b 52%,
+    #10b981 76%,
+    #6366f1 100%
+  );
+}
+
+.spectrum-text {
+  background: linear-gradient(
+    110deg,
+    #ea580c 0%,
+    #f97316 32%,
+    #e11d48 64%,
+    #4f46e5 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  background-size: 180% auto;
+  animation: spectrum-shift 9s ease infinite;
+}
+
+@keyframes spectrum-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Smooth GPU-composited Marquee Tracks */
+@keyframes marquee-scroll-left {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-scroll-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll-left 32s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-right {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll-right 36s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .animate-marquee-left,
+.marquee-wrapper:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee-left,
+  .animate-marquee-right,
+  .spectrum-text {
+    animation: none !important;
+  }
+}

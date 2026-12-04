@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Major search engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap location
+Sitemap: https://winwrite.pk/sitemap.xml

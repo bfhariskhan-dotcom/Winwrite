@@ -1,0 +1,6 @@
+{
+  "name": "Winwrite",
+  "description": "Winwrite crafts high-converting copywriting, investor-ready business plans, and winning business proposals from Deans Trade Center, Peshawar Cantt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

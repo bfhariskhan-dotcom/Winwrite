@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://winwrite.pk/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://i.postimg.cc/d3dRRCYG/Whats-App-Image-2026-11-22-at-7-40-42-PM.jpg</image:loc>
+      <image:title>Winwrite Copywriting &amp; Business Books Studio</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://winwrite.pk/books</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://i.postimg.cc/nLxdN6k9/From-Business-Idea-to-Winning-Proposal.png</image:loc>
+      <image:title>From Business Idea to Winning Proposal Book Cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://i.postimg.cc/zfNd49j3/From-Waste-to-Gems-2-Chap.jpg</image:loc>
+      <image:title>From Waste to Gems Book Cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://i.postimg.cc/25YHgPwZ/the-right-busniss-idea.png</image:loc>
+      <image:title>The Right Business Idea Book Cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://i.postimg.cc/YS7XTJ3F/Your-Ecommerce-Journey-intro.png</image:loc>
+      <image:title>Your Ecommerce Journey Book Cover</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://winwrite.pk/services</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://winwrite.pk/about</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://i.postimg.cc/g2VD05Tv/Picture1.jpg</image:loc>
+      <image:title>Saad Hafeez Copywriter Mentored by Hafizullah Khan</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://winwrite.pk/contact</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://winwrite.pk/privacy-policy</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://winwrite.pk/terms-and-conditions</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+</urlset>
